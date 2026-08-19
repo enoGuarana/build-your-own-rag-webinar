@@ -1,0 +1,7 @@
+Chunking e a estrategia de dividir documentos longos em partes menores.
+
+Chunks muito pequenos podem perder contexto importante. Por exemplo, uma definicao pode ficar separada da regra que explica quando ela deve ser aplicada.
+
+Chunks muito grandes podem trazer informacao demais e aumentar ruido na busca.
+
+Um bom tamanho de chunk equilibra contexto suficiente com foco na pergunta.

@@ -1,0 +1,7 @@
+Um sistema RAG combina busca de informacao com geracao de texto.
+
+A primeira fase e a indexacao. Nessa fase, documentos sao carregados, divididos em partes menores chamadas chunks, convertidos em embeddings e salvos em um banco vetorial.
+
+A segunda fase e a consulta. Quando uma pergunta chega, o sistema transforma a pergunta em embedding, busca os chunks mais parecidos e usa esses trechos como contexto para gerar uma resposta.
+
+O objetivo do RAG e responder usando conhecimento externo ao modelo, com fontes recuperadas do acervo.

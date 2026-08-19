@@ -1,0 +1,5 @@
+Politicas de acesso definem quem pode visualizar, editar ou compartilhar documentos internos.
+
+Em um RAG corporativo, o retrieval deve respeitar permissoes. Um usuario so deve recuperar chunks de documentos que ele ja poderia acessar no sistema original.
+
+Controle de acesso nao deve ser aplicado apenas depois da resposta. Ele precisa estar presente antes ou durante a busca dos documentos.

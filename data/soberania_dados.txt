@@ -1,0 +1,5 @@
+Soberania dos dados significa manter controle sobre onde os dados ficam, quem pode acessa-los e quais leis se aplicam a eles.
+
+Usar um modelo local pode ajudar, mas nao garante sozinho a soberania dos dados.
+
+Tambem e necessario controlar armazenamento, logs, permissoes, backups, auditoria, rede e ciclo de vida dos documentos.

@@ -1,0 +1,5 @@
+Governanca de dados define regras para organizar, proteger e rastrear informacoes.
+
+Em um projeto de RAG, a rastreabilidade das fontes e essencial. Cada chunk deve manter metadados como nome do arquivo, numero do trecho e origem do documento.
+
+Ao responder uma pergunta, o sistema deve mostrar quais fontes foram recuperadas. Isso ajuda revisores humanos a verificar se a resposta esta bem fundamentada.
